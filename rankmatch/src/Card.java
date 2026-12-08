@@ -66,10 +66,10 @@ public final class Card implements Comparable<Card> {
         }
     }
 
-    /** e.g. "8 of Diamonds", "Jack of Hearts". */
+    /** e.g. "8♦", "J♥". */
     @Override
     public String toString() {
-        return this.rank.getDisplayName() + " of " + this.suit.getDisplayName();
+        return this.rank.getSymbol() + this.suit.getSymbol();
     }
 
     /**

@@ -6,13 +6,13 @@ import java.util.Stack;
 /**
  * A standard 52-card deck (no jokers) that can be shuffled and dealt from the top.
  *  There is no reset method: a new Deck is created whenever a full deck is needed.
- * Each player gets a brand new Deck, so there is no reset method.
+ * Each player gets a brand-new Deck, so there is no reset method.
  *
- * The cards are held in a Stack (lecture A5.1). A deck of cards behaves like a stack:
+ * The cards are held in a Stack. A deck of cards behaves like a stack:
  * you only ever take the card on the top, so dealing is a pop(), which is O(1).
  * Only the traditional stack operations are used: push(), pop(), peek() and empty().
  *
- * Alternatives considered: an ArrayList (lecture A4.3), which allows access anywhere
+ * Alternatives considered: an ArrayList, which allows access anywhere
  * in the list even though the game never needs it, or a fixed-size Card[] array like
  * the ArrayBag (lecture A3.3), which would need a separate counter for the top card.
  */

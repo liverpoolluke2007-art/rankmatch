@@ -3,19 +3,25 @@
  * so the deck holds 52 distinct cards and so each card can be displayed.
  */
 public enum Suit {
-    HEARTS("Hearts"),
-    DIAMONDS("Diamonds"),
-    CLUBS("Clubs"),
-    SPADES("Spades");
+    HEARTS("Hearts", "♥"),
+    DIAMONDS("Diamonds", "♦"),
+    CLUBS("Clubs", "♣"),
+    SPADES("Spades", "♠");
 
     private final String displayName;
+    private final String symbol;
 
-    Suit(String displayName) {
+    Suit(String displayName, String symbol) {
         this.displayName = displayName;
+        this.symbol = symbol;
     }
 
     public String getDisplayName() {
         return displayName;
+    }
+
+    public String getSymbol() {
+        return symbol;
     }
 
     @Override
